@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Magic Garden Pop",
+    "slug": "magic-garden-pop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#FFF8E7",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sprout.magicgardenpop"
+    },
+    "android": {
+      "package": "com.sprout.magicgardenpop",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#C8E6C9"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FFF8E7"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {}
+    }
+  }
+}
